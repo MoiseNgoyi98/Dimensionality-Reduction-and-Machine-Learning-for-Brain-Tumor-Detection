@@ -1,0 +1,13 @@
+# Data files
+*.npy
+*.npz
+data/
+dataset/
+MRI_Tumor_Classification/*.npy
+
+# Python cache
+__pycache__/
+*.pyc
+
+
+
